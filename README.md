@@ -68,9 +68,4 @@ Developed a job recommendation system using semantic embeddings with fairness-aw
 **Tech:** Python, Sentence-BERT / MPNet, SHAP
 
 
-## Links
-
-- GitHub: https://github.com/Vishnu1721  
-- LinkedIn: *(add if you want)*  
-
 ⭐ Always open to learning, collaboration, and building impactful systems.

@@ -21,7 +21,7 @@ I am actively applying for **Full Stack Developer, Backend Engineer, Software En
 <sub>Master of Science in Computer Science</sub>  
 
 **SSN College of Engineering, Chennai**  
-<sub>Bachelor of Technology in Information Technology</sub>  
+<sub>Bachelor of Engineering in Computer Science</sub>  
 
 
 ## Experience

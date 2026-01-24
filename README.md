@@ -4,24 +4,24 @@
 ### Full Stack Developer
 
 🎓 Master’s student in Computer Science at the University of Illinois Chicago  
-💻 ~2 years of industry experience building production-grade software  
+💻 ~2 years of industry experience  
 📍 Chicago, IL  
-
 
 
 ## About Me
 
-I am a Computer Science graduate student with hands-on industry experience designing and building scalable web applications and distributed backend systems. I have worked across the full stack, developing RESTful services, microservices, and data-driven platforms with a strong emphasis on performance, reliability, and clean system design.
+I am a Computer Science graduate student with industry experience building scalable web applications and backend services. My work focuses on full-stack development, backend systems, RESTful APIs, and data-driven applications, with an emphasis on performance, reliability, and clean software design.
 
-My interests lie at the intersection of **full-stack engineering, distributed systems, data engineering, and applied machine learning**, and I enjoy building projects that reflect real-world constraints, production-style architectures, and measurable impact.
-
+I am actively applying for **Full Stack Developer, Backend Engineer, Software Engineer, Data Science, and Machine Learning roles**, and I enjoy working with concepts such as system design, API development, data analysis, and applied machine learning to solve real-world problems.
 
 
 ## Education
 
 **University of Illinois at Chicago**  
-*Master of Science in Computer Science*
+<sub>Master of Science in Computer Science</sub>  
 
+**SSN College of Engineering, Chennai**  
+<sub>Bachelor of Technology in Information Technology</sub>  
 
 
 ## Experience
@@ -29,55 +29,43 @@ My interests lie at the intersection of **full-stack engineering, distributed sy
 ### Software Developer — Comcast | Full Stack Developer  
 *July 2023 – July 2024*
 
-- Built and maintained scalable full-stack applications supporting enterprise voice platforms, improving UI responsiveness and backend reliability.
-- Developed distributed RESTful services and microservices to enhance system availability, fault tolerance, and operational monitoring.
-- Created internal administrative dashboards to streamline workflows and simplify access to voice service configurations.
+- Built and enhanced full-stack applications supporting enterprise voice platforms, improving frontend responsiveness and backend stability.
+- Developed backend APIs and services to improve system availability, fault tolerance, and operational monitoring.
+- Created internal dashboards to streamline workflows and simplify configuration of voice services.
 
 ### Software Developer Intern — Comcast | Backend Developer  
 *Jan 2023 – June 2023*
 
-- Implemented backend REST APIs using Spring Boot to support core voice service features in a Linux production environment.
-- Optimized SQL queries and backend logic to reduce latency and improve performance of distributed services.
-- Designed automated test suites using JUnit to improve code coverage, stability, and reduce manual testing overhead.
-
+- Implemented backend REST services using Spring Boot to support core voice features in a Linux production environment.
+- Optimized backend logic and database queries to reduce latency and improve overall service performance.
+- Developed automated test suites using JUnit to improve code reliability and reduce manual testing effort.
 
 
 ## Projects
 
 ### AWS vs GCP Data Pipeline: Real-Time Streaming Benchmark  
-Benchmarked real-time data pipelines across AWS and GCP using a common workload to evaluate performance, cost, and scalability.  
+Benchmarked real-time data pipelines across AWS and GCP using a common workload to evaluate performance and cost efficiency.  
 **Tech:** AWS (EC2, Kinesis, Lambda, DynamoDB), GCP (Compute Engine, Pub/Sub, Cloud Functions, Bigtable)
 
-
-
 ### AI-Assisted Academic Collaboration Platform  
-Developed a full-stack academic collaboration system with distributed analytics to support code analysis and performance insights.  
-**Tech:** React, Node.js, Express, Apache Spark
-
-
+Developed a full-stack academic collaboration system with analytics support for code analysis and performance insights.  
+**Tech:** JavaScript, HTML, CSS, React, Node.js, Express, Apache Spark, SQL
 
 ### E-Commerce Shopping Web Application  
-Built a responsive e-commerce platform with dynamic product management and real-time cart and checkout functionality.  
-**Tech:** React, Java, JavaScript, REST APIs
-
-
+Built a responsive e-commerce platform with dynamic product listings and real-time cart and checkout functionality.  
+**Tech:** Java, JavaScript, REST APIs, HTML, CSS
 
 ### Reddit Data Exploration and Engagement Analysis  
 Created data pipelines to analyze large-scale Reddit interaction data and trained models to predict user engagement patterns.  
-**Tech:** Python, SQL, PRAW API
-
-
+**Tech:** Python, PRAW API, NumPy, Pandas, Matplotlib, Seaborn
 
 ### Sentiment-Driven Hybrid Recommendation System  
-Designed a hybrid recommender combining NLP-based content filtering with collaborative filtering to improve recommendation quality.  
+Designed a hybrid recommendation system combining NLP-based content filtering with collaborative filtering.  
 **Tech:** Python, NLP (TF-IDF), Logistic Regression
 
-
-
 ### Fair and Explainable Job Recommendation System  
-Implemented a large-scale job recommendation pipeline with semantic embeddings and fairness-aware ranking evaluation.  
+Developed a job recommendation system using semantic embeddings with fairness-aware ranking evaluation.  
 **Tech:** Python, Sentence-BERT / MPNet, SHAP
-
 
 
 ## Links

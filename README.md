@@ -15,6 +15,8 @@ I am a Computer Science graduate student with industry experience building scala
 I am actively applying for **Full Stack Developer, Backend Engineer, Software Engineer, Data Science, and Machine Learning roles**, and I enjoy working with concepts such as system design, API development, data analysis, and applied machine learning to solve real-world problems.
 
 
+## Education
+
 **University of Illinois at Chicago**  
 <sub>Master of Science in Computer Science</sub>  
 

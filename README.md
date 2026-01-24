@@ -6,7 +6,7 @@
 💻 Software Developer with ~2 years of industry experience  
 📍 Chicago, IL  
 
----
+
 
 ## 👋 About Me
 
@@ -14,7 +14,7 @@ I am a Computer Science graduate student with industry experience building scala
 
 I enjoy working on problems at the intersection of **distributed systems, data engineering, and applied machine learning**, and I’m actively building projects that reflect production-style design and real-world constraints.
 
----
+
 
 ## 🧠 Core Strengths
 
@@ -24,7 +24,7 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - **Software Engineering Practices:** CI/CD pipelines, automated testing, version control, and system monitoring.
 - **Applied Machine Learning:** NLP-based recommendation systems, predictive modeling, and data-driven analysis.
 
----
+
 
 ## 💼 Experience
 
@@ -42,7 +42,7 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Leveraged SQL queries and backend logic to reduce latency and enhance distributed and resilient voice service performance, integrating CI/CD pipelines and automated testing.
 - Engineered test automation frameworks using JUnit, improving backend system reliability, code coverage, and reducing manual testing by 30%.
 
----
+
 
 ## 🛠️ Projects
 
@@ -52,7 +52,7 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Designed scalable real-time data pipelines on AWS and GCP to compare performance and cost-efficiency.
 - Conducted benchmarking and metric analysis focusing on throughput, latency, and resource utilization.
 
----
+
 
 ### AI-Assisted Academic Collaboration Platform  
 **Tech:** React, Node.js, Express, Apache Spark
@@ -60,7 +60,7 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Built a secure and scalable academic full-stack collaboration application integrating RESTful APIs for seamless client–server communication.
 - Integrated Apache Spark for distributed analytics and AI-based code analysis to identify performance bottlenecks and suggest optimization strategies.
 
----
+
 
 ### E-Commerce Shopping Web Application  
 **Tech:** React, Java, JavaScript, REST APIs
@@ -68,7 +68,7 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Developed a full-stack e-commerce web application with responsive UI, dynamic product listings, and real-time cart and checkout management.
 - Optimized frontend state management and backend database interactions to improve response time and overall performance efficiency.
 
----
+
 
 ### Reddit Data Exploration and Engagement Analysis  
 **Tech:** Python, SQL, PRAW API
@@ -76,7 +76,7 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Built data pipelines to collect and process large-scale Reddit user interaction data.
 - Developed a machine learning–based engagement prediction model and performed exploratory data analysis to identify behavioral patterns.
 
----
+
 
 ### Sentiment-Driven Hybrid Recommendation System  
 **Tech:** Python, NLP (TF-IDF), Logistic Regression
@@ -84,7 +84,6 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Built a hybrid recommendation system combining NLP-based content filtering with collaborative filtering.
 - Designed cold-start recommendation strategies using popularity-weighted ranking for users with limited interaction history.
 
----
 
 ### Fair and Explainable Job Recommendation System  
 **Tech:** Python, Sentence-BERT / MPNet, SHAP
@@ -92,20 +91,19 @@ I enjoy working on problems at the intersection of **distributed systems, data e
 - Developed a large-scale job recommendation system using semantic embeddings and collaborative filtering for resume–job matching.
 - Implemented fairness-aware ranking techniques and evaluated exposure using diversity, stability, and fairness metrics.
 
----
 
 ## 📚 Education
 
 **University of Illinois at Chicago**  
 *Master of Science in Computer Science*  
 
----
+
 
 ## 🔗 Links
 
 - GitHub: https://github.com/Vishnu1721
 - LinkedIn: *(add if you want)*
 
----
+
 
 ⭐ *Always open to collaboration, learning, and building impactful systems.*

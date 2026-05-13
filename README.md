@@ -67,5 +67,13 @@ Designed a hybrid recommendation system combining NLP-based content filtering wi
 Developed a job recommendation system using semantic embeddings with fairness-aware ranking evaluation.  
 **Tech:** Python, Sentence-BERT / MPNet, SHAP
 
+### AI-Assisted Academic Reading Research Study  
+Conducted mixed-method UX research and HCI analysis to evaluate how AI-assisted reading impacts comprehension, cognitive load, trust, and reading efficiency for graduate students. Designed user interviews, usability surveys, and competitive analysis, and synthesized findings into actionable recommendations and roadmap improvements through qualitative and quantitative analysis.  
+**Tech:** UX Research, HCI, SUS, SWAT, Qualitative Analysis, Statistical Analysis, Data Visualization
+
+### End-to-End Encrypted Messaging with Telegram MTProto 2.0 (Prototype)  
+Built a Python-based secure messaging system implementing Telegram’s MTProto 2.0 protocol with Diffie–Hellman key exchange, AES-IGE encryption, PKCS#7 padding, and SHA-256 key derivation for secure communication. Developed a client-server relay with offline message queuing and a Tkinter GUI for interactive messaging and asynchronous networking.  
+**Tech:** Python, MTProto 2.0, AES-IGE, Diffie–Hellman, Tkinter, pycryptodome, pyDH, Telethon, aiohttp, lz4
+
 
 ⭐ Always open to learning, collaboration, and building impactful systems.

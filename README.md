@@ -67,6 +67,16 @@ Designed a hybrid recommendation system combining NLP-based content filtering wi
 Developed a job recommendation system using semantic embeddings with fairness-aware ranking evaluation.  
 **Tech:** Python, Sentence-BERT / MPNet, SHAP
 
+### RAARL: Response-Adaptive Attribute Acquisition for Personalized LLM Safety
+Trained a reinforcement learning policy (Double DQN) formulated as an MDP to dynamically select user context attributes based on conversational history, replacing static pre-planned question sequences.  
+Achieved 0.784 safety-critical coverage on 100 held-out profiles, outperforming a fixed-ordering baseline by +0.093 coverage and +0.045 efficiency across 3 seeds.  
+**Tech:** Python, Reinforcement Learning, Double DQN, MDP, NLP, MiniLM, PyTorch, Groq API (LLaMA-3.1-8B)
+
+### Adaptive Fairness Monitoring Under Distribution Shift
+Built a post-deployment fairness monitoring framework triggering Pareto-based threshold adaptation across six fairness metrics on a frozen classifier without retraining.  
+Validated across 12 real ACS Census deployment windows under distribution shift, achieving 92% reduction in Equalized Odds Difference; outperformed single-metric hill-climbing by 4.7× on EOD.  
+**Tech:** Python, Scikit-Learn, Pareto Optimization, Logistic Regression, Gradient Boosting, Fairness Metrics (DPD, EOD, Predictive Parity)
+
 ### AI-Assisted Academic Reading Research Study  
 Conducted mixed-method UX research and HCI analysis to evaluate how AI-assisted reading impacts comprehension, cognitive load, trust, and reading efficiency for graduate students. Designed user interviews, usability surveys, and competitive analysis, and synthesized findings into actionable recommendations and roadmap improvements through qualitative and quantitative analysis.  
 **Tech:** UX Research, HCI, SUS, SWAT, Qualitative Analysis, Statistical Analysis, Data Visualization

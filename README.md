@@ -1,87 +1,48 @@
-## Hi there 👋
+# Vishnu Sree Chitraju
 
-# Vishnu Sree  
-### Full Stack Developer
+**Software engineer · San Francisco, CA**
 
-🎓 Master’s student in Computer Science at the University of Illinois Chicago  
-💻 ~2 years of industry experience  
-📍 Chicago, IL  
+I build full-stack applications, voice agents, and tools for testing AI systems. At Comcast, I built software for configuring voice services. At the University of Illinois Chicago, I worked on machine learning systems for clinical research.
 
+[Portfolio](https://vishnusreeportfolio.netlify.app/) · [Full-stack & AI résumé](https://vishnusreeportfolio.netlify.app/Vishnu_Sree_Chitraju_Resume.pdf) · [ML & robotics résumé](https://vishnusreeportfolio.netlify.app/Vishnu_Sree_Chitraju_Data_ML_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/vishnusree-chitraju/)
 
-## About Me
+## Featured projects
 
-I am a Computer Science graduate student with industry experience building scalable web applications and backend services. My work focuses on full-stack development, backend systems, RESTful APIs, and data-driven applications, with an emphasis on performance, reliability, and clean software design.
-
-I am actively applying for **Full Stack Developer, Backend Engineer, Software Engineer, Data Science, and Machine Learning roles**, and I enjoy working with concepts such as system design, API development, data analysis, and applied machine learning to solve real-world problems.
-
-
-## Education
-
-**University of Illinois at Chicago**  
-<sub>Master of Science in Computer Science</sub>  
-
-**SSN College of Engineering, Chennai**  
-<sub>Bachelor of Technology in Information Technology</sub>  
-
+| Project | What I built |
+| --- | --- |
+| [**InsureOps**](https://github.com/Vishnu1721/InsureOps) | A commercial insurance demo that turns a voice interview into a structured application. A broker reviews eligibility and simulated carrier quotes. Payment and financing checks catch discrepancies before activation. |
+| [**ForgeAI**](https://github.com/Vishnu1721/ForgeAI) | A sales tool for chemical suppliers. It matches requests from email to catalog items, checks prices and stock, and reserves inventory when an approved quote becomes an order. |
+| [**BankPilot**](https://github.com/Vishnu1721/bankpilot) | A browser agent that learns a savings balance lookup in a mock credit union. Playwright replays the steps for a different member and verifies the result with zero additional model calls. |
+| [**SpeakNow**](https://github.com/Vishnu1721/Vishnu1721/blob/main/projects/speaknow.md) | A simulated patient that calls an AI receptionist. I ran **113 test calls** and documented **16 issues** across appointment and phone workflows. |
+| **Humanoid robotics** · [Balance](https://github.com/Vishnu1721/Humanoid-Balance-agibot) · [Speech & gestures](https://github.com/Vishnu1721/Robot-speech-gesture-orchestration) | A MuJoCo controller for the AgiBot A3 Ultra that alternated single-leg stances with **1.31° peak torso rotation** in simulation. I also prototyped speech and gesture coordination with AimDK. |
 
 ## Experience
 
-### Software Developer — Comcast | Full Stack Developer  
-*July 2023 – July 2024*
+**University of Illinois Chicago · Graduate Research Assistant**  
+November 2024 – May 2026
 
-- Built and enhanced full-stack applications supporting enterprise voice platforms, improving frontend responsiveness and backend stability.
-- Developed backend APIs and services to improve system availability, fault tolerance, and operational monitoring.
-- Created internal dashboards to streamline workflows and simplify configuration of voice services.
+- Built data ingestion and inference pipelines for two PyTorch models across seven research sites. The models achieved 95% segmentation accuracy and 87% depression screening accuracy.
+- Built a React and FastAPI app for 30+ researchers on an NIH-funded project. I used MCP to coordinate model tool calls and reduced latency by 40%.
 
-### Software Developer Intern — Comcast | Backend Developer  
-*Jan 2023 – June 2023*
+**Comcast · Full Stack Developer**  
+July 2023 – July 2024
 
-- Implemented backend REST services using Spring Boot to support core voice features in a Linux production environment.
-- Optimized backend logic and database queries to reduce latency and improve overall service performance.
-- Developed automated test suites using JUnit to improve code reliability and reduce manual testing effort.
+- Built an Angular and TypeScript dashboard that let operators configure voice services. I developed the Java and Spring Boot APIs behind it and investigated production issues across services.
 
+**Comcast · Software Developer Intern, Backend**  
+January – June 2023
 
-## Projects
+- Built and tested Spring Boot APIs that handled 100,000+ monthly transactions on Linux. I optimized database queries and added JUnit and Mockito tests.
 
-### AWS vs GCP Data Pipeline: Real-Time Streaming Benchmark  
-Benchmarked real-time data pipelines across AWS and GCP using a common workload to evaluate performance and cost efficiency.  
-**Tech:** AWS (EC2, Kinesis, Lambda, DynamoDB), GCP (Compute Engine, Pub/Sub, Cloud Functions, Bigtable)
+## More work
 
-### AI-Assisted Academic Collaboration Platform  
-Developed a full-stack academic collaboration system with analytics support for code analysis and performance insights.  
-**Tech:** JavaScript, HTML, CSS, React, Node.js, Express, Apache Spark, SQL
+- **Cloud and data** · [AWS and GCP streaming benchmark](https://github.com/Vishnu1721/AWS-VS-GCP-Data-Pipeline-Comparative-Analysis-of-Real-Time-Data-Streaming) compares cost, latency, and throughput. I also modeled Reddit engagement from user behavior.
+- **AI evaluation** · [RAARL](https://github.com/Vishnu1721/RAARL) learns which context to request before answering. [Adaptive fairness monitoring](https://github.com/Vishnu1721/CS516-Project) tracks disparities as the data distribution changes.
+- **Recommendations** · [Explainable job matching](https://github.com/Vishnu1721/Fair-and-Explainable-Job-Recommendation-System) uses semantic embeddings. [Restaurant recommendations](https://github.com/Vishnu1721/Restaurant-Recomm) combine review sentiment with collaborative filtering.
+- **Applications** · [Academic collaboration platform](https://github.com/Vishnu1721/AI-Assisted-Academic-Collaboration-Platform) · [E-commerce storefront](https://github.com/Vishnu1721/E-Commerce-Shopping-Web-App) · [Encrypted messaging prototype](https://github.com/Vishnu1721/End-to-End-Encryption-Messaging-Protocol)
+- **Research** · [Predicting lung cancer mutations from histopathology images](https://openalex.org/works/W4390232902) · Mixed-methods study of usability and workload in AI-assisted academic reading.
 
-### E-Commerce Shopping Web Application  
-Built a responsive e-commerce platform with dynamic product listings and real-time cart and checkout functionality.  
-**Tech:** Java, JavaScript, REST APIs, HTML, CSS
+## Education
 
-### Reddit Data Exploration and Engagement Analysis  
-Created data pipelines to analyze large-scale Reddit interaction data and trained models to predict user engagement patterns.  
-**Tech:** Python, PRAW API, NumPy, Pandas, Matplotlib, Seaborn
-
-### Sentiment-Driven Hybrid Recommendation System  
-Designed a hybrid recommendation system combining NLP-based content filtering with collaborative filtering.  
-**Tech:** Python, NLP (TF-IDF), Logistic Regression
-
-### Fair and Explainable Job Recommendation System  
-Developed a job recommendation system using semantic embeddings with fairness-aware ranking evaluation.  
-**Tech:** Python, Sentence-BERT / MPNet, SHAP
-
-### RAARL: Response-Adaptive Attribute Acquisition for Personalized LLM Safety
-Trained a reinforcement learning policy (Double DQN) formulated as an MDP to dynamically select user context attributes based on conversational history, replacing static pre-planned question sequences.    
-**Tech:** Python, Reinforcement Learning, Double DQN, MDP, NLP, MiniLM, PyTorch, Groq API (LLaMA-3.1-8B)
-
-### Adaptive Fairness Monitoring Under Distribution Shift
-Built a post-deployment fairness monitoring framework triggering Pareto-based threshold adaptation across six fairness metrics on a frozen classifier without retraining.  
-**Tech:** Python, Scikit-Learn, Pareto Optimization, Logistic Regression, Gradient Boosting, Fairness Metrics (DPD, EOD, Predictive Parity)
-
-### AI-Assisted Academic Reading Research Study  
-Conducted mixed-method UX research and HCI analysis on AI-assisted reading, synthesizing usability findings into actionable recommendations through qualitative and quantitative analysis.  
-**Tech:** UX Research, HCI, SUS, SWAT, Qualitative Analysis, Statistical Analysis, Data Visualization
-
-### End-to-End Encrypted Messaging with Telegram MTProto 2.0 (Prototype)
-Built a secure Python messaging system using MTProto 2.0 with Diffie–Hellman key exchange, AES-IGE encryption, and a Tkinter GUI with offline message queuing.  
-**Tech:** Python, MTProto 2.0, AES-IGE, Diffie–Hellman, Tkinter, pycryptodome, pyDH, Telethon, aiohttp, lz4
-
-
-⭐ Always open to learning, collaboration, and building impactful systems.
+- **MS in Computer Science**, University of Illinois Chicago · May 2026
+- **BE in Computer Science and Engineering**, SSN College of Engineering · May 2023

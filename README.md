@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # Vishnu Sree  
-### Full Stack Developer
+### Software Engineer
 
 🎓 Master’s degree in Computer Science at the University of Illinois Chicago  
 💻 ~2 years of industry experience  
